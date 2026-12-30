@@ -41,7 +41,7 @@ The replay assumes travel times stay the same.
 
 [![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Supply_chain_dashboard_17986557245530/Supplychaindashboard)
 
-**Power BI**
+**Power BI** ([download](powerbi/Supply_chain_dashboard.pbix))
 
 ![Power BI delivery page](images/dashboard_powerbi_delivery.png)
 ![Power BI orders and money page](images/dashboard_powerbi_money.png)
@@ -56,6 +56,7 @@ The replay assumes travel times stay the same.
 |---|---|
 | [`sql`](sql) | Setup and 14 business questions in MySQL |
 | [`report`](report) | Every question with its query, result and meaning |
+| [`powerbi`](powerbi) | Two-page Power BI dashboard with the data inside |
 | [`excel`](excel) | Dashboard with year and region dropdowns, driven by formulas, with the order data |
 | [`docs`](docs) | The interactive story (plain HTML, CSS, JavaScript and WebGL) |
 | [`images`](images) | Charts used on this page |
