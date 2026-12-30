@@ -2,7 +2,7 @@
 
 **Same-day delivery is late seven times out of eight.** This project follows 12,000 orders from 2023 and 2024 to find out why a third of them arrive late, and what would fix it.
 
-### [Interactive story](https://adityavaidya-data.github.io/supply-chain-analytics/) · [Report (PDF)](report/Supply_Chain_Report.pdf) · [Excel dashboard](excel/Supply_chain_dashboard.xlsx)
+### [Interactive story](https://adityavaidya-data.github.io/supply-chain-analytics/) · [Tableau dashboard](https://public.tableau.com/views/Supply_chain_dashboard_17986434172110/Supplychaindashboard) · [Report (PDF)](report/Supply_Chain_Report.pdf) · [Excel dashboard](excel/Supply_chain_dashboard.xlsx)
 
 [![12,000 orders flying around a globe](images/01_globe.jpg)](https://adityavaidya-data.github.io/supply-chain-analytics/)
 
@@ -33,7 +33,22 @@ The replay assumes travel times stay the same.
 |---|---|
 | ![Arrival day by ship mode](images/02_race.jpg) | ![On time by ship mode](images/03_ship_modes.jpg) |
 | ![On time by days in the warehouse](images/04_warehouse_days.jpg) | ![On time by supplier tier](images/05_suppliers.jpg) |
-| ![Revenue by customer type](images/06_wholesale.jpg) | ![Excel dashboard](images/dashboard_excel.png) |
+| ![Revenue by customer type](images/06_wholesale.jpg) | |
+
+## The dashboards
+
+**Tableau** ([open it live](https://public.tableau.com/views/Supply_chain_dashboard_17986434172110/Supplychaindashboard))
+
+[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Supply_chain_dashboard_17986434172110/Supplychaindashboard)
+
+**Power BI**
+
+![Power BI delivery page](images/dashboard_powerbi_delivery.png)
+![Power BI orders and money page](images/dashboard_powerbi_money.png)
+
+**Excel** ([download](excel/Supply_chain_dashboard.xlsx))
+
+![Excel dashboard](images/dashboard_excel.png)
 
 ## What's in this repository
 
@@ -50,6 +65,7 @@ The replay assumes travel times stay the same.
 - A practice dataset used for training, not the records of a real company. It covers 1,500 customers, 32 suppliers, 20 warehouses and 92 products.
 - **On time** means the order arrived on or before its promised date.
 - **Warehouse days** run from the order to the day it shipped. **Travel days** run from shipping to arrival.
+- Tableau and Excel show the fill rate as units shipped out of units ordered (96.9%). Power BI shows the average fill rate per order (96.8%).
 - The data does not name a currency, so revenue is shown without one.
 - The land on the globe comes from [Natural Earth](https://www.naturalearthdata.com/).
 
