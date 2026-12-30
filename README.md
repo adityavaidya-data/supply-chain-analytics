@@ -2,7 +2,7 @@
 
 **Same-day delivery is late seven times out of eight.** This project follows 12,000 orders from 2023 and 2024 to find out why a third of them arrive late, and what would fix it.
 
-### [Interactive story](https://adityavaidya-data.github.io/supply-chain-analytics/) · [Tableau dashboard](https://public.tableau.com/views/Supply_chain_dashboard_17986434172110/Supplychaindashboard) · [Report (PDF)](report/Supply_Chain_Report.pdf) · [Excel dashboard](excel/Supply_chain_dashboard.xlsx)
+### [Interactive story](https://adityavaidya-data.github.io/supply-chain-analytics/) · [Tableau dashboard](https://public.tableau.com/views/Supply_chain_dashboard_17986557245530/Supplychaindashboard) · [Report (PDF)](report/Supply_Chain_Report.pdf) · [Excel dashboard](excel/Supply_chain_dashboard.xlsx)
 
 [![12,000 orders flying around a globe](images/01_globe.jpg)](https://adityavaidya-data.github.io/supply-chain-analytics/)
 
@@ -37,9 +37,9 @@ The replay assumes travel times stay the same.
 
 ## The dashboards
 
-**Tableau** ([open it live](https://public.tableau.com/views/Supply_chain_dashboard_17986434172110/Supplychaindashboard))
+**Tableau** ([open it live](https://public.tableau.com/views/Supply_chain_dashboard_17986557245530/Supplychaindashboard))
 
-[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Supply_chain_dashboard_17986434172110/Supplychaindashboard)
+[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Supply_chain_dashboard_17986557245530/Supplychaindashboard)
 
 **Power BI**
 
