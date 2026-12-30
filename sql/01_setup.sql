@@ -1,3 +1,4 @@
+-- Author: Aditya Vaidya
 -- Supply Chain Analysis: setup
 -- Load the six data sheets into these tables first, then run this file once (MySQL 8):
 -- fact_orders, fact_inventory, dim_customer, dim_product, dim_supplier, dim_warehouse

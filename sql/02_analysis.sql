@@ -1,3 +1,4 @@
+-- Author: Aditya Vaidya
 -- Supply Chain Analysis: 14 business questions
 -- Run 01_setup.sql first.
 
